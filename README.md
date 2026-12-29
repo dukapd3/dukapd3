@@ -2,6 +2,7 @@
   <img src="banner.png" alt="Eduarda Deiró, Engenharia de Software" width="100%" />
 </p>
 
+
 ## Sobre mim
 
 ```
